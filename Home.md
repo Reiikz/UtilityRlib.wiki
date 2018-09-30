@@ -3,8 +3,11 @@
 this contains the following Classes:
 ### CollectionHelper:
 static class with the following methods:
+
 int FindSmallest(int[])                     returns the smallest number on a int array
+
 int SumAll(int[])                           returns the sum of all the array
+
 int CountOf(string[] input, string text)    returns how many times the string text was found on the array input
 
 ### Grid<T>:
