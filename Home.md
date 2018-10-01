@@ -77,4 +77,4 @@ CountText(this String str, string find) counts the times a string is found insid
 
 string[] Explode(this String str, string del) a very well known function that i had to write myself 'cause C# does not have it
 
-that's all that i consider useful and useable that this library has except for the Grid class, i'm lazy and i actually don't know if it works
+that's all that i consider useful and useable that this library has except for the Grid class, i'm lazy and i actually don't know if it works, (at least it compiles so don't worry about having to remove it if you want to compile the class library)
